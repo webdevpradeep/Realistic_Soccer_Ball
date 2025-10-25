@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #0d0d1f;
+}
+canvas {
+  display: block;
+}
+#score {
+  position: absolute;
+  background: linear-gradient(90deg, rgb(10, 240, 130, 0.8), rgb(0, 0, 0, 0));
+  width: 100px;
+  height: 30px;
+  top: 20px;
+  left: 20px;
+  color: #fff;
+  text-align: center;
+  font-size: 25px;
+  z-index: 69;
+}
